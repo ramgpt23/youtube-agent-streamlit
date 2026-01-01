@@ -12,7 +12,7 @@ short_description: Example Space for running youtube agent Streamlit app.
 Example code for creating a YouTube agent with Streamlit and hosting via Hugging Face Spaces.
 
 Resources:
-- [HF Spaces app](https://huggingface.co/spaces/ram414/streamlit-app)
+- [HF Spaces app](https://huggingface.co/spaces/ram414/youtube-agent-streamlit)
 
 ## How to Run This Example
 
@@ -52,7 +52,7 @@ Resources:
 
     ```
     # In your youtube-agent-streamlit directory
-    git remote add hf https://huggingface.co/spaces/{your_hr_username}/streamlit-app.git
+    git remote add hf https://huggingface.co/spaces/{your_hr_username}/youtube-agent-streamlit.git
     ```
 3. Push code to HF spaces (may need to force first push)
 
