@@ -3,6 +3,9 @@ from youtube_transcript_api.proxies import GenericProxyConfig
 import re
 import os
 from agents import function_tool
+from dotenv import load_dotenv
+
+load_dotenv()
 
 @function_tool
 def fetch_video_transcript(url: str) -> str:
